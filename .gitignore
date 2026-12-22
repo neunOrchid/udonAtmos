@@ -1,0 +1,13 @@
+# Visual Studio
+.vs/
+*.sln
+*.csproj
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 常见的临时 / 系统文件
+.DS_Store
+Thumbs.db
+*.tmp
