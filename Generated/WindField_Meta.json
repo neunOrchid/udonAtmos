@@ -1,0 +1,20 @@
+{
+    "floorName": "Plane (1)",
+    "boundsCenter": {
+        "x": 0.0,
+        "y": -0.5,
+        "z": 0.0
+    },
+    "boundsSize": {
+        "x": 30.0,
+        "y": 6.661338147750939e-16,
+        "z": 30.0
+    },
+    "sampleHeight": 0.800000011920929,
+    "presetDirection": 8,
+    "windAngleDeg": 315.0,
+    "snapAlleyToPreset": true,
+    "arrowSpacingMeters": 1.2000000476837159,
+    "resolution": 512,
+    "flowDirPng": "Assets/neunOrchid/udonAtmos/Generated/T_UdonAtmos_WindFlowDir.png"
+}

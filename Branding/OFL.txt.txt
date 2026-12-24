@@ -1,0 +1,8 @@
+Third-Party Fonts Notice
+
+This package includes the following fonts licensed under the SIL Open Font License, Version 1.1 (OFL 1.1):
+- Cinzel (Copyright The Cinzel Project Authors)
+- Shippori Mincho (Copyright The Shippori Mincho Project Authors)
+- Source Han Serif CN / 思源宋体 (Copyright Adobe / Google)
+
+Full license text: https://openfontlicense.org/

@@ -1,0 +1,141 @@
+{
+    "loop": true,
+    "days": [
+        {
+            "name": "Day 1",
+            "durationSeconds": 600.0,
+            "keys": [
+                {
+                    "name": "01:01",
+                    "hour": 1.0299999713897706,
+                    "sunAzimuth": 92.7699966430664,
+                    "clouds": 0.28999999165534975,
+                    "rain": 0.0,
+                    "wetness": 0.0,
+                    "windAngle": 210.38999938964845,
+                    "windSpeed": 2.5999999046325685,
+                    "cloudScale": 1.4500000476837159,
+                    "cloudSoftness": 0.5,
+                    "cloudLightStrength": 2.0
+                },
+                {
+                    "name": "01:22",
+                    "hour": 1.3700000047683716,
+                    "sunAzimuth": 92.7699966430664,
+                    "clouds": 0.4099999964237213,
+                    "rain": 0.0,
+                    "wetness": 0.0,
+                    "windAngle": 210.38999938964845,
+                    "windSpeed": 0.0,
+                    "cloudScale": 1.4500000476837159,
+                    "cloudSoftness": 0.5,
+                    "cloudLightStrength": 2.0
+                },
+                {
+                    "name": "02:35",
+                    "hour": 2.5899999141693117,
+                    "sunAzimuth": 92.7699966430664,
+                    "clouds": 0.4000000059604645,
+                    "rain": 0.0,
+                    "wetness": 0.0,
+                    "windAngle": 210.38999938964845,
+                    "windSpeed": 0.0,
+                    "cloudScale": 1.4500000476837159,
+                    "cloudSoftness": 0.5,
+                    "cloudLightStrength": 2.0
+                },
+                {
+                    "name": "02:52",
+                    "hour": 2.869999885559082,
+                    "sunAzimuth": 92.7699966430664,
+                    "clouds": 0.4000000059604645,
+                    "rain": 0.0,
+                    "wetness": 0.0,
+                    "windAngle": 237.27000427246095,
+                    "windSpeed": 0.029999999329447748,
+                    "cloudScale": 1.4500000476837159,
+                    "cloudSoftness": 0.5,
+                    "cloudLightStrength": 2.0
+                },
+                {
+                    "name": "03:00",
+                    "hour": 3.009999990463257,
+                    "sunAzimuth": 92.7699966430664,
+                    "clouds": 0.4000000059604645,
+                    "rain": 0.0,
+                    "wetness": 0.0,
+                    "windAngle": 237.08999633789063,
+                    "windSpeed": 1.899999976158142,
+                    "cloudScale": 1.4500000476837159,
+                    "cloudSoftness": 0.5,
+                    "cloudLightStrength": 2.0
+                },
+                {
+                    "name": "05:55",
+                    "hour": 5.920000076293945,
+                    "sunAzimuth": 92.7699966430664,
+                    "clouds": 0.38999998569488528,
+                    "rain": 0.0,
+                    "wetness": 0.0,
+                    "windAngle": 233.55999755859376,
+                    "windSpeed": 1.9900000095367432,
+                    "cloudScale": 1.4500000476837159,
+                    "cloudSoftness": 0.5,
+                    "cloudLightStrength": 2.0
+                },
+                {
+                    "name": "06:05",
+                    "hour": 6.099999904632568,
+                    "sunAzimuth": 92.7699966430664,
+                    "clouds": 0.38999998569488528,
+                    "rain": 0.0,
+                    "wetness": 0.0,
+                    "windAngle": 233.33999633789063,
+                    "windSpeed": 0.0,
+                    "cloudScale": 1.4500000476837159,
+                    "cloudSoftness": 0.5,
+                    "cloudLightStrength": 2.0
+                },
+                {
+                    "name": "07:14",
+                    "hour": 7.239999771118164,
+                    "sunAzimuth": 92.7699966430664,
+                    "clouds": 0.3799999952316284,
+                    "rain": 0.0,
+                    "wetness": 0.0,
+                    "windAngle": 231.9600067138672,
+                    "windSpeed": 0.0,
+                    "cloudScale": 1.4500000476837159,
+                    "cloudSoftness": 0.5,
+                    "cloudLightStrength": 2.0
+                },
+                {
+                    "name": "07:42",
+                    "hour": 7.710000038146973,
+                    "sunAzimuth": 92.7699966430664,
+                    "clouds": 0.3799999952316284,
+                    "rain": 0.0,
+                    "wetness": 0.0,
+                    "windAngle": 360.0,
+                    "windSpeed": 0.0,
+                    "cloudScale": 1.4500000476837159,
+                    "cloudSoftness": 0.5,
+                    "cloudLightStrength": 2.0
+                },
+                {
+                    "name": "08:07",
+                    "hour": 8.119999885559082,
+                    "sunAzimuth": 92.7699966430664,
+                    "clouds": 0.3799999952316284,
+                    "rain": 0.0,
+                    "wetness": 0.0,
+                    "windAngle": 356.45001220703127,
+                    "windSpeed": 5.0,
+                    "cloudScale": 1.4500000476837159,
+                    "cloudSoftness": 0.5,
+                    "cloudLightStrength": 2.0
+                }
+            ]
+        }
+    ]
+}

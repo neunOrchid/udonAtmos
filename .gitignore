@@ -11,3 +11,7 @@
 .DS_Store
 Thumbs.db
 *.tmp
+
+# udonAtmos 自动生成的超大草场资产（避免触发 GitHub 100MB 限制）
+Generated/Grass/M_UdonAtmos_GrassField.asset
+Generated/Grass/M_UdonAtmos_GrassField.asset.meta
