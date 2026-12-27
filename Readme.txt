@@ -1,23 +1,58 @@
-# udonAtmos
+udonAtmos — neunOrchid
 
-**neunOrchid**
+An all-in-one Time, Weather, and Wind system for VRChat worlds (UdonSharp), complete with an in-world control menu and editor tools.
+VRChat ワールド向けの時間・天気・風力統合システム（UdonSharp）です。ワールド内操作メニューとエディタツールが付属します。
 
-给 VRChat / Unity 世界用的时间、天气、风力系统（UdonSharp），外带游戏内菜单控制和一套编辑器工具。
+━━━━━━━━━━━━━━━━━━━━
+■ Features / 主な機能
+━━━━━━━━━━━━━━━━━━━━
 
-## 功能
+[EN]
+• Time System: Sun/moon angles and day-night cycle with quick presets and smooth transitions.
+• Weather System: Linked clouds, rain, and surface wetness with linear, steady transitions when switching presets.
+• Wind System: Global wind direction and speed control, obstacle-aware flow map baking, and a pure directional arrow preview (arrows scale and shift color by wind speed).
+• In-World Menu: One-click World Space menu connected directly to Time, Weather, and Wind modules.
+• Editor Tools (EN / 日本語 / 中文):
+- udonAtmos Installer: One-click setup / repair for your scene.
+- udonAtmos: Live parameter tuning and preset previews.
+- Wind Field Baker: Bake 4-dir / 8-dir wind flow maps from scene colliders.
+- Image Stitcher: Diagonal feather-blending for same-angle comparison shots (no dividers, adjustable ratios) with built-in brand watermarking.
 
-- **时间系统**：太阳/月亮角度、昼夜过渡，支持快捷预设。
-- **天气系统**：云量、雨幕、地面湿度联动，切换时匀速平滑过渡。
-- **风力系统**：风向/风速全局控制，带障碍物绕流烘焙和纯风向箭头预览（箭头随风速变长、变色）。
-- **菜单控制**：一键生成 World Space 游戏内菜单，直接控制时间、天气和风力。
-- **编辑器工具**：
-  - `neunOrchid → udonAtmos Installer`：一键安装 / 修复场景配置
-  - `neunOrchid → udonAtmos`：编辑器里直接调参数看效果
-  - `neunOrchid → udonAtmos Wind Field Baker`：烘焙 4 向 / 8 向风场贴图
-  - `neunOrchid → udonAtmos Image Stitcher`：多张同角度截图斜切拼接（无分割线，可调比例），自动加品牌水印
+[JP]
+• 時間システム：太陽・月の角度と昼夜サイクル。クイックプリセットと滑らかな遷移に対応。
+• 天気システム：雲量・雨・地面の濡れが連動。プリセット切り替え時も一定の速度で自然に変化します。
+• 風力システム：全体の風向・風速制御、コライダーに基づく障害物回り込みのベイク、風速に応じて長さ・色が変わる矢印プレビュー付き。
+• ワールド内メニュー：時間・天気・風力を直接操作できる World Space メニューをワンクリック生成。
+• エディタツール（EN / 日本語 / 中文 対応）：
+- udonAtmos Installer：シーンへのワンクリック導入・修復
+- udonAtmos：エディタ上でのパラメータ調整・プリセット確認
+- Wind Field Baker：4方向 / 8方向の風向マップを一括ベイク
+- Image Stitcher：同アングルの比較画像を境界線なしの斜めぼかしで結合（比率調整可・透かし自動付与）
 
-编辑器支持 EN / 日本語 / 中文 切换。
+━━━━━━━━━━━━━━━━━━━━
+■ How to Use / 導入方法
+━━━━━━━━━━━━━━━━━━━━
 
-## 字体
+1. Import the unitypackage into your VRChat World project.
+unitypackage を VRChat ワールドプロジェクトにインポートします。
+2. Open `neunOrchid → udonAtmos Installer` and click Install.
+上部メニュー `neunOrchid → udonAtmos Installer` からワンクリックで導入します。
+3. (Optional) Generate the in-world menu from the menu bar, and add Colliders to walls/obstacles before baking wind flow maps.
+（任意）ワールド内メニューを生成できます。風向ベイクを行う場合は、壁や障害物に Collider を付けておいてください。
 
-`Branding/` 里的 `Cinzel`、`Shippori Mincho`、`Source Han Serif CN` 都是 OFL 1.1 开源字体。
+━━━━━━━━━━━━━━━━━━━━
+■ Requirements & Notes / 動作環境・注意事項
+━━━━━━━━━━━━━━━━━━━━
+
+• Dependencies: VRChat SDK3 - Worlds & UdonSharp
+• Platform: PCVR / PC (Not tested for Quest)
+• Included fonts in `Branding/` (`Cinzel`, `Shippori Mincho`, `Source Han Serif CN`) are licensed under SIL OFL 1.1.
+
+━━━━━━━━━━━━━━━━━━━━
+■ Credit / クレジット (Free to Use / 無料)
+━━━━━━━━━━━━━━━━━━━━
+
+Free to use! If you use udonAtmos in a published VRChat world, please credit me in the world description or on a credit board:
+無料でお使いいただけます。公開ワールドで使用される際は、ワールド説明文やクレジット欄などに以下の表記を入れていただけると嬉しいです。
+
+> udonAtmos by neunOrchid
